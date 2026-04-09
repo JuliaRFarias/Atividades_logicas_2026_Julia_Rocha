@@ -1,0 +1,6 @@
+"# Atividades_logicas_2026_Julia_Rocha" 
+"# Atividades_logicas_2026_Julia_Rocha" 
+"# Atividades_logicas_2026_Julia_Rocha" 
+"# Atividades_logicas_2026_Julia_Rocha" 
+"# Atividades_logicas_2026_Julia_Rocha" 
+"# Atividades_logicas_2026_Julia_Rocha" 
