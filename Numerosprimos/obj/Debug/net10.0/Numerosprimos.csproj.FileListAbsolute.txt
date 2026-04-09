@@ -1,0 +1,14 @@
+C:\Projeto Avaliação\Numerosprimos\bin\Debug\net10.0\Numerosprimos.exe
+C:\Projeto Avaliação\Numerosprimos\bin\Debug\net10.0\Numerosprimos.deps.json
+C:\Projeto Avaliação\Numerosprimos\bin\Debug\net10.0\Numerosprimos.runtimeconfig.json
+C:\Projeto Avaliação\Numerosprimos\bin\Debug\net10.0\Numerosprimos.dll
+C:\Projeto Avaliação\Numerosprimos\bin\Debug\net10.0\Numerosprimos.pdb
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\Numerosprimos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\Numerosprimos.AssemblyInfoInputs.cache
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\Numerosprimos.AssemblyInfo.cs
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\Numerosprimos.csproj.CoreCompileInputs.cache
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\Numerosprimos.dll
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\refint\Numerosprimos.dll
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\Numerosprimos.pdb
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\Numerosprimos.genruntimeconfig.cache
+C:\Projeto Avaliação\Numerosprimos\obj\Debug\net10.0\ref\Numerosprimos.dll

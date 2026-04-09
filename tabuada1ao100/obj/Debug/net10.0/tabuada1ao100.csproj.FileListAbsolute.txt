@@ -1,0 +1,14 @@
+C:\Projeto Avaliação\tabuada1ao100\bin\Debug\net10.0\tabuada1ao100.exe
+C:\Projeto Avaliação\tabuada1ao100\bin\Debug\net10.0\tabuada1ao100.deps.json
+C:\Projeto Avaliação\tabuada1ao100\bin\Debug\net10.0\tabuada1ao100.runtimeconfig.json
+C:\Projeto Avaliação\tabuada1ao100\bin\Debug\net10.0\tabuada1ao100.dll
+C:\Projeto Avaliação\tabuada1ao100\bin\Debug\net10.0\tabuada1ao100.pdb
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\tabuada1ao100.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\tabuada1ao100.AssemblyInfoInputs.cache
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\tabuada1ao100.AssemblyInfo.cs
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\tabuada1ao100.csproj.CoreCompileInputs.cache
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\tabuada1ao100.dll
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\refint\tabuada1ao100.dll
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\tabuada1ao100.pdb
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\tabuada1ao100.genruntimeconfig.cache
+C:\Projeto Avaliação\tabuada1ao100\obj\Debug\net10.0\ref\tabuada1ao100.dll
